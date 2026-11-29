@@ -43,3 +43,8 @@ Sample: 12 finished matches opened (11 provincial, 1 Ireland), plus match lists,
 - Refresh stalled 19-22 Nov 2026: data stopped saving while feed calls still ran. Most likely the KV free plan's 1000 writes a day (two writes per feed call, plus page-triggered retries). Fixed 22 Nov: call counts are kept in memory and written once per run, page-triggered refreshes are limited to one per half hour, and failures are recorded. `/api/status` shows last refresh, today's calls and the last run's error; `/api/status?run=1` runs a refresh only when the data is over 6 hours old.
 - `tools/build_scorers.py` now sends a plain client name to Wikipedia (no email address).
 - Open: shirt photo rights before launch; delete `_site-export.tgz`, `_titles-export.tgz`, `_comps-export.tgz` from the assets folder.
+
+## Own photographs (29 Nov 2026)
+- Match pages show a "From the stands" strip when `public/data/photos.json` has the match id (four across on desktop, sideways swipe on phones). Files: `public/img/photos/<name>.webp` (1200 on the long side) and `<name>-s.webp` (480), location data stripped. Same pattern as manutd.wiki.
+- First set: Ireland 43-15 Fiji, 14 Nov 2026 (id 45308875), eight photos. Richard named the players in the captions (Prendergast, Baloucoune, Beirne); never name players from faces.
+- Source: his Mac's Photos library (no album; by date). Originals exported with AppleScript to Pictures/Claude outputs/match-photo-review/originals-fiji and converted there with ImageMagick. Contact sheets of all 111 photos from the night are in that folder (sheet_Fiji_2026_1/2).

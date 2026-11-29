@@ -1,6 +1,6 @@
 <!doctype html><html lang="en-IE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0a6b3d"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Ireland Rugby"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet"><link rel="stylesheet" href="/rugby.css"><script src="/rugby.js"></script><title>Match · Ireland Rugby</title></head><body>
 <script>IR.shell('')</script>
-<main id="main" class="wrap"><section class="card" id="b"><p class="empty">Loading…</p></section><div class="two" id="sheets"></div><div id="hl"></div></main>
+<main id="main" class="wrap"><section class="card" id="b"><p class="empty">Loading…</p></section><div id="ph"></div><div class="two" id="sheets"></div><div id="hl"></div></main>
 <script>
 (async () => {
   const POS = { 1: 'Loosehead prop', 2: 'Hooker', 3: 'Tighthead prop', 4: 'Lock', 5: 'Lock', 6: 'Blindside flanker', 7: 'Openside flanker', 8: 'Number 8', 9: 'Scrum-half', 10: 'Fly-half', 11: 'Left wing', 12: 'Inside centre', 13: 'Outside centre', 14: 'Right wing', 15: 'Full-back' };
@@ -37,6 +37,12 @@
       b.insertAdjacentHTML('beforeend', `<div class="scorers"><div><h3>${IR.esc(m.h.n)}</h3>${IR.sideScorers(s.h)}</div><div><h3>${IR.esc(m.a.n)}</h3>${IR.sideScorers(s.a)}</div></div>${warn}`);
     }).catch(() => {});
     if (d?.highlights?.length) document.getElementById('hl').innerHTML = '<section class="card"><h2>Highlights</h2><div class="hl">' + d.highlights.map((v) => `<a href="${IR.esc(v.url)}" target="_blank" rel="noopener">${v.img ? `<img src="${IR.esc(v.img)}" alt="" loading="lazy" width="320" height="180">` : ''}${IR.esc(v.title)}<small>${IR.esc(v.channel || '')}</small></a>`).join('') + '</div></section>';
+    // Richard's own photographs from the match (public/data/photos.json)
+    fetch('/data/photos.json').then((x) => x.json()).then((ph) => {
+      const l = (ph.matches || {})[m.id]; if (!l || !l.length) return;
+      const fig = (p) => { const u = '/img/photos/' + p.f, sw = Math.round(p.w * 480 / Math.max(p.w, p.h)); return `<figure><a href="${u}.webp"><img src="${u}-s.webp" srcset="${u}-s.webp ${sw}w, ${u}.webp ${p.w}w" sizes="(max-width:640px) 62vw, 290px" alt="${IR.esc(p.cap)}" width="${p.w}" height="${p.h}" loading="lazy" decoding="async"></a><figcaption>${IR.esc(p.cap)}</figcaption></figure>`; };
+      document.getElementById('ph').innerHTML = `<section class="card"><div class="sth"><h2>From the stands</h2><span class="stc">Photos: ${IR.esc(ph.credit || '')}</span></div><div class="stands">${l.map(fig).join('')}</div></section>`;
+    }).catch(() => {});
     IR.footer(null);
   } catch (e) { b.innerHTML = '<p class="empty">Match not found. <a href="/">Back to the home page</a>.</p>'; }
 })();

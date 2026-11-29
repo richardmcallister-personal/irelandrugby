@@ -1,0 +1,56 @@
+{
+ "note": "Richard's own photographs. Files are /img/photos/<f>.webp (1200 on the long side) and <f>-s.webp (480), location data stripped. matches is keyed by feed match id.",
+ "credit": "Richard McAllister",
+ "matches": {
+  "45308875": [
+   {
+    "f": "fiji-2026-aviva",
+    "w": 1200,
+    "h": 900,
+    "cap": "The Aviva Stadium before kick-off"
+   },
+   {
+    "f": "fiji-2026-huddle",
+    "w": 675,
+    "h": 1200,
+    "cap": "Fiji's huddle before the start"
+   },
+   {
+    "f": "fiji-2026-prendergast",
+    "w": 900,
+    "h": 1200,
+    "cap": "Sam Prendergast lines up a kick"
+   },
+   {
+    "f": "fiji-2026-scrum",
+    "w": 900,
+    "h": 1200,
+    "cap": "A scrum close to the touchline"
+   },
+   {
+    "f": "fiji-2026-scoreboard",
+    "w": 900,
+    "h": 1200,
+    "cap": "Full time: Ireland 43, Fiji 15"
+   },
+   {
+    "f": "fiji-2026-baloucoune",
+    "w": 900,
+    "h": 1200,
+    "cap": "Robert Baloucoune after the final whistle"
+   },
+   {
+    "f": "fiji-2026-beirne",
+    "w": 900,
+    "h": 1200,
+    "cap": "Tadhg Beirne with supporters after the match"
+   },
+   {
+    "f": "fiji-2026-full-time",
+    "w": 1200,
+    "h": 900,
+    "cap": "The Aviva Stadium after the final whistle"
+   }
+  ]
+ }
+}

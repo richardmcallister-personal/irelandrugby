@@ -368,3 +368,10 @@ details.acc>summary:hover{color:var(--accent-ink)}
 .calbtn button:hover{background:#0a6b3d;color:#fff}
 #u{word-break:break-all;font-size:13px}
 ul.plain{margin:0;padding-left:18px}ul.plain li{margin:0 0 8px}
+
+/* Own photographs: the "From the stands" strip on a match page */
+.sth{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px}.stc{font-size:12px;color:var(--muted)}
+.stands{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.stands figure{margin:0}
+.stands img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:var(--tint);border-radius:8px}
+.stands figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.4}
+@media (max-width:640px){.stands{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-16px;padding-right:16px}.stands figure{flex:0 0 62%;scroll-snap-align:start}}

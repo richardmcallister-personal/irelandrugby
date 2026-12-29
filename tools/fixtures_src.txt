@@ -15,14 +15,14 @@
 2026-12-27|19:45|urc|munster|leinster|Thomond Park
 2027-01-02|17:15|urc|connacht|munster|Dexcom Stadium
 2027-01-02|19:45|urc|leinster|ulster|Laya Arena
-2027-01-09|17:30|cc|leinster|pau|
+2027-01-09|17:30|cc|leinster|pau|Laya Arena
 2027-01-09|20:00|cc|connacht|toulouse|Dexcom Stadium
 2027-01-10|13:00|ch|perpignan|ulster|Stade Aimé Giral
 2027-01-10|15:15|cc|bordeaux-begles|munster|Stade Chaban-Delmas
 2027-01-16|15:15|ch|ulster|dragons|Affidea Stadium
 2027-01-16|17:30|cc|munster|gloucester|Thomond Park
 2027-01-16|17:30|cc|la-rochelle|connacht|Stade Marcel-Deflandre
-2027-01-16|20:00|cc|leicester-tigers|leinster|
+2027-01-16|20:00|cc|leicester-tigers|leinster|Mattioli Woods Welford Road
 2027-01-22|19:45|urc|ulster|sharks|Affidea Stadium
 2027-01-23|17:30|urc|leinster|dragons|Laya Arena
 2027-01-23|19:45|urc|munster|connacht|Thomond Park
